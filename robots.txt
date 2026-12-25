@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trek-with-neeraj-trekking-website.kapil0103.workers.dev/sitemap.xml
